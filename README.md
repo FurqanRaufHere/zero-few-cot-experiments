@@ -1,8 +1,6 @@
-# Advanced Prompting Lab: Zero-Shot, Few-Shot, and Chain-of-Thought (CoT)
+# Advanced Prompting:
   
 The goal of this was to experiment with different prompting strategies and compare how they affect reasoning and accuracy of large language models (LLMs).
-
----
 
 ## Overview
 I tested three prompting strategies on reasoning-based tasks:
